@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Pet Clinic & Parlour — Premium Veterinary Care, Mira Road</title>
+  <meta name="description" content="Royal Pet Clinic & Parlour by Dr. Krishna H. Ingole, premium veterinary clinic and pet parlour in Mira Road East, Thane. Services include treatment, grooming, surgery support, de-worming, anti-tick care, tests and behavioural counselling." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="preloader" id="preloader">
+    <div class="loader-animal">
+      <div class="loader-face">🐶</div>
+      <div class="loader-heart">❤</div>
+    </div>
+    <p>Preparing Royal Care...</p>
+  </div>
+
+  <div class="bg-canvas" id="pawCanvas"></div>
+
+  <nav id="navbar">
+    <a href="#home" class="nav-logo">
+      <img src="assets/clinic-1.png" alt="Royal Pet Clinic Logo" />
+      <div>
+        <strong>Royal Pet</strong>
+        <span>Clinic & Parlour</span>
+      </div>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#doctor">Doctor</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#awards">Awards</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-close" id="mobileClose">×</button>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#doctor">Doctor</a>
+    <a href="#services">Services</a>
+    <a href="#awards">Awards</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-eyebrow">🏆 Award Recognised Veterinary Care • Mira Road East</div>
+          <h1 class="type-title" aria-label="Where Royal Care Meets Healing Hearts">
+            <span id="typedHero"></span><span class="typing-caret">|</span>
+          </h1>
+          <p>
+            Royal Pet Clinic & Parlour is a trusted veterinary clinic and premium pet care brand led by
+            Dr. Krishna H. Ingole. We bring compassionate treatment, hygienic grooming, preventive care,
+            surgical guidance and practical pet-parent counselling under one roof.
+          </p>
+          <div class="hero-actions">
+            <a href="tel:+919619776442" class="btn-primary">📞 Call Clinic</a>
+            <a href="#services" class="btn-secondary">Explore Services</a>
+          </div>
+          <div class="live-status" id="liveStatus">
+            <span class="status-dot"></span>
+            <b>Checking clinic status...</b>
+          </div>
+          <div class="hero-stats">
+            <div><strong>16+</strong><span>Pet Care Services</span></div>
+            <div><strong>2023</strong><span>VIPM Appreciation</span></div>
+            <div><strong>2024</strong><span>Cardiology Recognition</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card-main">
+            <img src="assets/clinic-7.png" alt="Dr Krishna Ingole treating a pet dog">
+            <div class="hero-card-badge">
+              <span>🩺</span>
+              <div>
+                <strong>Dr. Krishna H. Ingole</strong>
+                <small>B.V.Sc & A.H. · M.V.Sc. Medicine · PhD</small>
+              </div>
+            </div>
+          </div>
+          <div class="float-card bottom">
+            <b>🐾 Gentle Care</b>
+            <small>Trusted by local pet parents</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-strip">
+      <article class="reveal">
+        <span>📍</span>
+        <div>
+          <b>Mira Road East, Thane 401107</b>
+          <p>Shop No.22, Jangid Home CHS, Opposite Hetal Park, Pleasant Park Road .</p>
+        </div>
+      </article>
+      <article class="reveal">
+        <span>☎️</span>
+        <div>
+          <b>Clinic Contact</b>
+          <p><a href="tel:+919619776442">+91 96197 76442</a></p>
+        </div>
+      </article>
+      <article class="reveal">
+        <span>✨</span>
+        <div>
+          <b>Why Pet Parents Trust Us</b>
+          <p>Precise diagnosis, supportive doctor, clean clinic, friendly grooming and reasonable care.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about-grid">
+        <div class="image-mosaic reveal">
+          <img class="img-a" src="assets/clinic-6.png" alt="Royal Pet Clinic exterior">
+          <img class="img-b" src="assets/clinic-3.png" alt="Dr Krishna Ingole in clinic">
+          <img class="img-c" src="assets/clinic-4.png" alt="Award plaque">
+        </div>
+        <div class="section-copy reveal">
+          <span class="section-eyebrow">About The Clinic</span>
+          <h2>A premium veterinary clinic with a warm, family-first approach.</h2>
+          <p>
+            Royal Pet Clinic & Parlour is built for pet parents who want trusted medical care,
+            clean facilities and emotionally supportive guidance. The clinic provides treatment,
+            procedures, preventive care, grooming and pet wellness services in a professional yet
+            friendly environment.
+          </p>
+          <p>
+            The brand personality is royal, caring and reliable: premium in presentation, practical
+            in treatment, and gentle in handling every pet.
+          </p>
+          <div class="brand-values">
+            <span>💗 Compassionate handling</span>
+            <span>🧼 Clean & hygienic clinic</span>
+            <span>🩺 Experienced veterinary care</span>
+            <span>🐶 Dogs, cats & companion pets</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="doctor section" id="doctor">
+      <div class="doctor-card reveal">
+        <img src="assets/clinic-2.png" alt="Dr Krishna Ingole">
+        <div>
+          <span class="section-eyebrow">Doctor Profile</span>
+          <h2>Dr. Krishna H. Ingole</h2>
+          <h3>B.V.Sc & A.H., M.V.Sc. Medicine, PhD</h3>
+       <p style="text-align: justify;">
+  Dr. Krishna H. Ingole is a recognised veterinary professional with
+  10+ years of experience in veterinary medicine, preventive care,
+  pet wellness, and clinical treatment. He is known for compassionate
+  pet care, precise diagnosis, and trusted treatment for dogs, cats,
+  and companion animals.
+
+  Dr. Ingole has received multiple recognitions and awards for his
+  contribution to veterinary science and has been honoured as a lead
+  speaker at national veterinary symposiums and professional medical
+  conferences across India.
+</p>
+          <div class="doctor-list">
+            <div><b>🎓 Qualification</b><span>B.V.Sc & A.H., M.V.Sc. Medicine, PhD</span></div>
+            <div><b>🎤 Recognition</b><span>Lead Speaker at national veterinary symposiums</span></div>
+            <div><b>🏆 Awards</b><span>VIPM Appreciation Award 2023 and cardiology recognition</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="why-choose section" id="why">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">Why Choose Us</span>
+        <h2>Premium care that feels personal, safe and trustworthy.</h2>
+        <p>Designed to build instant confidence for pet parents visiting the website for the first time.</p>
+      </div>
+
+      <div class="choose-grid">
+        <article class="choose-card reveal">
+          <span>🩺</span>
+          <h3>Experienced Veterinary Guidance</h3>
+          <p>Professional consultation, careful examination and practical treatment support for dogs, cats and companion pets.</p>
+        </article>
+        <article class="choose-card reveal">
+          <span>💗</span>
+          <h3>Gentle Emotional Care</h3>
+          <p>Pets are handled calmly and pet parents are guided without unnecessary panic or confusion.</p>
+        </article>
+        <article class="choose-card reveal">
+          <span>🧼</span>
+          <h3>Clean & Hygienic Setup</h3>
+          <p>A clinic environment focused on cleanliness, comfort and responsible care practices.</p>
+        </article>
+        <article class="choose-card reveal">
+          <span>✂️</span>
+          <h3>Clinic + Parlour Together</h3>
+          <p>Medical care, grooming, tick bath, coat hygiene and preventive wellness under one trusted brand.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="counter-band">
+      <div class="counter-grid">
+        <div class="counter-item reveal"><strong data-count="16">0</strong><span>Services Offered</span></div>
+        <div class="counter-item reveal"><strong data-count="20">0</strong><span>Award Recognitions</span></div>
+        <div class="counter-item reveal"><strong data-count="9">0</strong><span>Care Categories</span></div>
+        <div class="counter-item reveal"><strong data-count="100">0</strong><span>Premium Effort</span></div>
+      </div>
+    </section>
+
+    <section class="grooming section">
+      <div class="grooming-grid">
+        <div class="section-copy reveal">
+          <span class="section-eyebrow">Grooming Experience</span>
+          <h2>Fresh, clean and comfortable pets after every parlour visit.</h2>
+          <p>Use this section to highlight grooming, hair clipping, tick bath, coat care, hygiene support and friendly handling by the Royal Pet team.</p>
+          <div class="grooming-points">
+            <span>✂️ Hair clipping</span>
+            <span>🛁 Tick bath</span>
+            <span>✨ Coat hygiene</span>
+            <span>🐾 Friendly handling</span>
+          </div>
+        </div>
+
+        <div class="before-after reveal">
+          <div class="ba-card">
+            <img src="assets/clinic-21.png" alt="Pet care consultation">
+            <label>Before Care</label>
+          </div>
+          <div class="ba-card active">
+            <img src="assets/clinic-22.png" alt="Pet after care">
+            <label>After Royal Care</label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<section class="services section" id="services">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">Detailed Services</span>
+        <h2>Everything your pet needs — explained clearly.</h2>
+        <p>Detailed website-ready service explanations based on the clinic details you provided.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <div class="service-top"><span>🩺</span><h3>General Check-up</h3></div>
+          <p>A routine veterinary consultation for checking your pet’s overall health, symptoms, appetite, behaviour, skin, coat, eyes, ears and body condition. Best for early diagnosis and regular wellness monitoring.</p>
+          <ul><li>Basic health examination</li><li>Symptom discussion</li><li>Diet and care guidance</li></ul>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-top"><span>💊</span><h3>Medical Treatment</h3></div>
+          <p>Support for common pet health concerns such as vomiting, loose motions, fever, weakness, appetite loss, infections, allergies, skin problems and minor injuries with practical follow-up advice.</p>
+          <ul><li>Medicine guidance</li><li>Recovery monitoring</li><li>Pet-parent counselling</li></ul>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-top"><span>🏥</span><h3>Surgery & Procedure Support</h3></div>
+          <p>Professional guidance for surgery-related cases, minor procedures, pre-surgery checks and post-surgery recovery care. The focus is safety, hygiene, clear instructions and proper healing support.</p>
+          <ul><li>Pre-surgery consultation</li><li>Procedure support</li><li>Post-care advice</li></ul>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-top"><span>🔬</span><h3>Tests & Diagnosis Support</h3></div>
+          <p>When symptoms require deeper evaluation, tests help understand the pet’s health condition better. Diagnostic guidance supports accurate treatment planning and timely decision-making.</p>
+          <ul><li>Clinical evaluation</li><li>Test advice</li><li>Condition tracking</li></ul>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-top"><span>✂️</span><h3>Grooming & Parlour</h3></div>
+          <p>Professional grooming support for hygiene, comfort and appearance. Grooming also helps identify ticks, coat issues, skin irritation and cleanliness problems early.</p>
+          <ul><li>Hair clipping</li><li>Coat care</li><li>Friendly handling</li></ul>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-top"><span>🪲</span><h3>Anti-Tick Management</h3></div>
+          <p>Tick issues can cause itching, skin infection and serious tick-borne problems. The clinic guides pet parents with tick bath, prevention routines and coat checks for better protection.</p>
+          <ul><li>Tick bath support</li><li>Preventive routine</li><li>Skin comfort care</li></ul>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-top"><span>🐛</span><h3>De-Worming</h3></div>
+          <p>Scheduled de-worming helps maintain gut health, appetite, growth and immunity. Especially useful for puppies, kittens and pets that go outdoors frequently.</p>
+          <ul><li>Routine de-worming</li><li>Digestive wellness</li><li>Preventive care</li></ul>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-top"><span>🐱</span><h3>Cat Medicine Available</h3></div>
+          <p>Cat care requires calm handling and suitable medicine guidance. The clinic supports common cat health needs such as appetite issues, skin concerns, digestive problems and routine consultation.</p>
+          <ul><li>Cat consultation</li><li>Medicine support</li><li>Gentle handling</li></ul>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-top"><span>🧠</span><h3>Behavioural Counselling</h3></div>
+          <p>Guidance for anxiety, aggression, barking, fear, poor eating habits, training concerns and adjustment problems. Helps pet parents create a better home routine.</p>
+          <ul><li>Behaviour guidance</li><li>Owner education</li><li>Pet-friendly routines</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="care-path section">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">Care Flow</span>
+        <h2>How your pet is cared for.</h2>
+      </div>
+      <div class="path-grid">
+        <article class="reveal"><b>01</b><h3>Listen & Understand</h3><p>Symptoms, history and pet-parent concerns are understood first.</p></article>
+        <article class="reveal"><b>02</b><h3>Clinical Examination</h3><p>The pet is checked gently with attention to comfort and safety.</p></article>
+        <article class="reveal"><b>03</b><h3>Treatment Plan</h3><p>Medicine, tests, procedure or grooming support is advised as needed.</p></article>
+        <article class="reveal"><b>04</b><h3>Follow-up Care</h3><p>Clear home-care, diet, hygiene and recovery instructions are shared.</p></article>
+      </div>
+    </section>
+
+    <section class="awards section" id="awards">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">Awards & Recognition</span>
+        <h2>Recognition that builds confidence and trust.</h2>
+      </div>
+      <div class="award-grid">
+        <article class="award-card reveal">
+          <img src="assets/clinic-41.png" alt="Lead Speaker award">
+          <div>
+            <h3>Lead Speaker — National Symposium</h3>
+            <p>Recognised at the National Symposium & 4th Annual Convention of Veterinary Internal & Preventive Medicine Society, December 18–19, 2023.</p>
+          </div>
+        </article>
+        <article class="award-card reveal">
+          <img src="assets/clinic-12.png" alt="VIPM Appreciation Award 2023">
+          <div>
+            <h3>VIPM Appreciation Award 2023</h3>
+            <p>Honoured during the 4th Annual Convention of VIPM and National Symposium at Faculty of Veterinary Sciences & Animal Husbandry, SKUAST Jammu.</p>
+          </div>
+        </article>
+        <article class="award-card reveal">
+          <img src="assets/clinic-8.png" alt="Veterinary Cardiology award">
+          <div>
+            <h3>Veterinary Cardiology Recognition 2024</h3>
+            <p>Lead speaker recognition at the Indian Society for Veterinary Cardiology symposium on canine echocardiographic assessment.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery section">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">Gallery</span>
+        <h2>Real clinic, real care, real recognition.</h2>
+      </div>
+      <div class="gallery-grid">
+        <img class="wide reveal" src="assets/clinic-61.png" alt="Award ceremony">
+        <img class="reveal" src="assets/clinic-9.png" alt="Pet treatment">
+        <img class="reveal" src="assets/clinic-11.png" alt="Dog consultation">
+        <img class="reveal" src="assets/clinic-10.png" alt="Clinic exterior">
+      </div>
+    </section>
+
+    <section class="reviews section" id="reviews">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">Pet Parent Reviews</span>
+        <h2>Warm words from families who trusted Royal Pet.</h2>
+        <p>Real appreciation-style review cards moving beautifully like a premium testimonial wall.</p>
+      </div>
+
+      <div class="review-marquee reveal">
+        <div class="review-track">
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“Very nice doctor, treated my dog very well. If I had not got this doctor, my dog would have not survived.”</p>
+            <b>— Priya Vinod</b>
+            <span>Dog Parent</span>
+          </article>
+
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“Very good vet doctor in Mira Road. My pet was treated very well and now absolutely fine.”</p>
+            <b>— Sameer</b>
+            <span>Pet Parent</span>
+          </article>
+
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“Excellent treatment, approachable anytime on a call and never creates panic.”</p>
+            <b>— Aashi</b>
+            <span>Pet Parent</span>
+          </article>
+
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“Dr. Ingole is knowledgeable, polite and the clinic is clean and well equipped.”</p>
+            <b>— Radhika</b>
+            <span>Cat Parent</span>
+          </article>
+
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“The diagnosis was precise, clinic was well-sanitised, booking was quick and prices were reasonable.”</p>
+            <b>— Danish Khan</b>
+            <span>Pet Parent</span>
+          </article>
+
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“Dr. Krishna is the best doctor for your pet. Gentle care and very supportive staff.”</p>
+            <b>— Rhiya</b>
+            <span>Pet Parent</span>
+          </article>
+
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“Both my dogs had gastrointestinal problems, but the doctor gave very good treatment.”</p>
+            <b>— Sameer</b>
+            <span>Dog Parent</span>
+          </article>
+
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“Bharat from Royal Pet Grooming is professional and treats pets in a friendly way.”</p>
+            <b>— Happy Customer</b>
+            <span>Grooming Review</span>
+          </article>
+
+          <!-- duplicate cards for infinite marquee loop -->
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“Very nice doctor, treated my dog very well. If I had not got this doctor, my dog would have not survived.”</p>
+            <b>— Priya Vinod</b>
+            <span>Dog Parent</span>
+          </article>
+
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“Very good vet doctor in Mira Road. My pet was treated very well and now absolutely fine.”</p>
+            <b>— Sameer</b>
+            <span>Pet Parent</span>
+          </article>
+
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“Excellent treatment, approachable anytime on a call and never creates panic.”</p>
+            <b>— Aashi</b>
+            <span>Pet Parent</span>
+          </article>
+
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“Dr. Ingole is knowledgeable, polite and the clinic is clean and well equipped.”</p>
+            <b>— Radhika</b>
+            <span>Cat Parent</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="faq section" id="faq">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">FAQ</span>
+        <h2>Common questions pet parents ask.</h2>
+      </div>
+
+      <div class="faq-list reveal">
+        <div class="faq-item active">
+          <button>What services are available at Royal Pet Clinic? <span>+</span></button>
+          <p>General check-up, medical treatment, surgery support, tests, grooming, anti-tick management, de-worming, cat medicine and behavioural counselling.</p>
+        </div>
+        <div class="faq-item">
+          <button>Where is the clinic located? <span>+</span></button>
+          <p>Shop No.22, Jangid Home Co.Operative Housing Society, Opposite Hetal Park, Pleasant Park Road, Mira Road East, Thane-401107.</p>
+        </div>
+        <div class="faq-item">
+          <button>Can I call before visiting? <span>+</span></button>
+          <p>Yes. Calling before visiting is recommended, especially for urgent concerns, grooming availability or late-evening care.</p>
+        </div>
+        <div class="faq-item">
+          <button>Is grooming also available? <span>+</span></button>
+          <p>Yes. Grooming support includes hair clipping, tick bath, coat hygiene and friendly pet handling.</p>
+        </div>
+      </div>
+    </section>
+
+<section class="visit section" id="contact">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">Visit Us</span>
+        <h2>Contact, clinic timing and location map.</h2>
+        <p>Everything pet parents need before visiting Royal Pet Clinic & Parlour.</p>
+      </div>
+
+      <div class="visit-grid reveal">
+        <div class="visit-info">
+          <h3>Royal Pet Clinic & Parlour</h3>
+          <p class="visit-lead">Premium veterinary treatment, grooming, preventive care and pet wellness support in Mira Road East.</p>
+
+          <div class="visit-detail">
+            <span>📍</span>
+            <div>
+              <b>Clinic Address</b>
+              <p>Shop No.22, Jangid Home Co.Operative Housing Society, Opposite Hetal Park, Pleasant Park Road, Mira Road East, Thane-401107, Maharashtra.</p>
+            </div>
+          </div>
+
+          <div class="visit-detail">
+            <span>☎️</span>
+            <div>
+              <b>Phone</b>
+              <p><a href="tel:+919619776442">+91 96197 76442</a></p>
+            </div>
+          </div>
+
+          <div class="visit-detail">
+            <span>🕒</span>
+            <div>
+              <b>Clinic Timing</b>
+              <p>Open Daily: 10:00 AM – 9:00 PM<br><small>Please call before visiting for emergency or late-evening care.</small></p>
+            </div>
+          </div>
+
+          <div class="visit-detail">
+            <span>🐾</span>
+            <div>
+              <b>Best For</b>
+              <p>General consultation, pet treatment, grooming, anti-tick care, de-worming, tests, procedures and surgery consultation.</p>
+            </div>
+          </div>
+
+          <div class="contact-actions">
+            <a class="btn-primary" href="tel:+919619776442">📞 Call Now</a>
+            <a class="btn-secondary" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Royal+Pet+Clinic+and+Parlour+Mira+Road+East+Thane">🗺 Open Google Map</a>
+          </div>
+        </div>
+
+        <div class="map-card">
+          <iframe
+            title="Royal Pet Clinic & Parlour Map"
+            src="https://www.google.com/maps?q=Royal%20Pet%20Clinic%20and%20Parlour%20Mira%20Road%20East%20Thane&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+          <div class="map-note">
+            <b>Landmark:</b> Opposite Hetal Park, Pleasant Park Road, Mira Road East.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2>Your pet deserves royal treatment.</h2>
+      <p>Call Royal Pet Clinic & Parlour for compassionate veterinary care in Mira Road East.</p>
+      <a href="tel:+919619776442">Call +91 96197 76442</a>
+    </section>
+  </main>
+
+
+  <div class="floating-actions">
+    <a href="tel:+919619776442" class="float-call">📞</a>
+    <a target="_blank" href="https://wa.me/919619776442?text=Hello%20Royal%20Pet%20Clinic%2C%20I%20want%20to%20know%20about%20your%20services." class="float-whatsapp">💬</a>
+  </div>
+
+  <div class="pet-chatbot" id="petChatbot">
+    <button class="chat-toggle" id="chatToggle" aria-label="Open pet assistant">🐶</button>
+    <div class="chat-window" id="chatWindow">
+      <div class="chat-head">
+        <div>
+          <strong>Royal Pet Assistant</strong>
+          <span>Ask basic clinic questions</span>
+        </div>
+        <button id="chatClose">×</button>
+      </div>
+      <div class="chat-body" id="chatBody">
+        <div class="bot-msg">Hi! I’m Royal Buddy 🐾 How can I help you?</div>
+        <div class="quick-questions">
+          <button data-q="clinic time">Clinic timing?</button>
+          <button data-q="services">Services?</button>
+          <button data-q="location">Location?</button>
+          <button data-q="contact">Contact?</button>
+        </div>
+      </div>
+      <div class="chat-input">
+        <input id="chatInput" type="text" placeholder="Type your question..." />
+        <button id="chatSend">Send</button>
+      </div>
+    </div>
+  </div>
+
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <strong>Royal Pet Clinic & Parlour</strong>
+        <p>Premium veterinary care, treatment, grooming and pet wellness in Mira Road East, Thane.</p>
+        <div class="footer-contact">
+          <a href="tel:+919619776442">📞 +91 96197 76442</a>
+          <a target="_blank" href="https://www.google.com/maps/search/?api=1&query=Royal+Pet+Clinic+and+Parlour+Mira+Road+East+Thane">📍 Open Location</a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#about">About Clinic</a>
+        <a href="#doctor">Doctor Profile</a>
+        <a href="#why">Why Choose Us</a>
+        <a href="#services">Services</a>
+        <a href="#awards">Awards</a>
+        <a href="#faq">FAQ</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Visit Us</a>
+      </div>
+
+      <div>
+        <h4>Services</h4>
+        <a href="#services">General Check-up</a>
+        <a href="#services">Medical Treatment</a>
+        <a href="#services">Surgery Support</a>
+        <a href="#services">Tests & Diagnosis</a>
+        <a href="#services">Pet Grooming</a>
+        <a href="#services">Anti-Tick Management</a>
+        <a href="#services">De-Worming</a>
+        <a href="#services">Cat Medicine</a>
+        <a href="#services">Behavioural Counselling</a>
+      </div>
+
+      <div>
+        <h4>Contact Details</h4>
+        <p>Shop No.22, Jangid Home CHS, Opposite Hetal Park, Pleasant Park Road, Mira Road East, Thane-401107.</p>
+        <p>Timing: 10:00 AM – 9:00 PM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2020 Royal Pet Clinic & Parlour. All rights reserved.</span>
+     <span>Designed & Developed by <b>YuRu Solutions</b>.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+  
+
+
+  
+
+
+<button id="footerTopBtn" class="footer-top-btn">↑ BACK TO TOP</button>
+</body>
+</html>
